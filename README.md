@@ -12,7 +12,27 @@ Tenho direcionado minha carreira para o desenvolvimento de software, aprofundand
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt1.png" width="100%" alt="Tecnologias">
 
-![Python, Java, JavaScript, TypeScript, PHP, Laravel, NestJS, PostgreSQL, MongoDB, Git](https://skillicons.dev/icons?i=python,java,js,ts,php,laravel,nestjs,postgres,mongodb,git&perline=10&theme=dark)
+#### 🔸 Front-end
+
+![Front-end](https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark)
+
+#### 🔸 Back-end
+
+![Back-end](https://skillicons.dev/icons?i=java,python,php,laravel,nodejs,nestjs&theme=dark)
+
+#### 🔸 Dados e bancos de dados
+
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb&theme=dark)
+
+![SQL](https://img.shields.io/badge/SQL-101419?style=for-the-badge&logo=sqlite&logoColor=FFA024)
+![Presto](https://img.shields.io/badge/Presto-101419?style=for-the-badge&logo=presto&logoColor=FFA024)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-101419?style=for-the-badge&logo=googlesheets&logoColor=34A853)
+![Apps Script](https://img.shields.io/badge/Apps_Script-101419?style=for-the-badge&logo=googleappsscript&logoColor=FFA024)
+![Excel](https://img.shields.io/badge/Excel-101419?style=for-the-badge&logo=googlesheets&logoColor=217346)
+
+#### 🔸 Ferramentas e versionamento
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark)
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt2.png" width="100%" alt="Projetos em destaque">
 
