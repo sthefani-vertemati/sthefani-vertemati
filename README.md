@@ -36,16 +36,22 @@ Tenho direcionado minha carreira para o desenvolvimento de software, aprofundand
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt2.png" width="100%" alt="Projetos em destaque">
 
-[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-ptcard0.png" width="100%" alt="Controle Financeiro API — Ver código ↗">](https://github.com/sthefani-vertemati/controle-financeiro-api)
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-ptcard0.png" width="100%" alt="Controle Financeiro API — Ver código">](https://github.com/sthefani-vertemati/controle-financeiro-api)
 
-API REST para registrar receitas e despesas, calcular o saldo e acompanhar os gastos com compras por impulso.
+API REST para gerenciamento financeiro pessoal, desenvolvida para controle de receitas e despesas, cálculo de saldo e acompanhamento de gastos por impulso.
 
-`TypeScript` `NestJS` `MongoDB`
+<img src="https://skillicons.dev/icons?i=ts,nestjs,mongodb&theme=dark" height="35" alt="TypeScript, NestJS e MongoDB">
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-ptcard1.png" width="100%" alt="Recovery Hub — Em desenvolvimento">
 
-Aplicação web que estou desenvolvendo para acompanhar perdas logísticas. O projeto prevê um histórico por pacote e uma validação para evitar cadastros duplicados.
+Aplicação web Full Stack para gestão de ocorrências logísticas e acompanhamento de recuperação financeira, inspirada na minha experiência profissional com análise de dados e processos operacionais.
 
-`PHP` `Laravel` `PostgreSQL` `JavaScript`
+<img src="https://skillicons.dev/icons?i=php,laravel,postgres,js,html,css&theme=dark" height="35" alt="PHP, Laravel, PostgreSQL, JavaScript, HTML5 e CSS3">
 
-[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">](https://www.linkedin.com/in/sthefani-vertemati/)
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sthefani-vertemati/">
+    <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">
+  </a>
+</p>
