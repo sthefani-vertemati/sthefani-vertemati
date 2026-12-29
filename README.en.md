@@ -1,38 +1,29 @@
-![Sthefani Vertemati — Software Development & Data Analytics](./circuito.gif)
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-banner.gif" width="100%" alt="Sthefani Vertemati — Software Development &amp; Data Analytics">
 
-[Português (BR)](./README.md) · **English**
+[Português (BR)](https://github.com/sthefani-vertemati/sthefani-vertemati/blob/main/README.md) · **English**
 
-## About me
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en0.png" width="100%" alt="About me">
 
-I’m **Sthefani Vertemati**, a Systems Analysis and Development student at Mackenzie Presbyterian University in São Paulo, Brazil. I work with data at Shopee and build web applications.
+I’m **Sthefani Vertemati**, a Systems Analysis and Development student at Mackenzie Presbyterian University. I work with data at Shopee and build web applications.
 
-When I analyze logistics losses, one question changes how I count them. Did a parcel appear twice in the same report, or did it show up again in a later week? I use **SQL (Presto)** to tell those cases apart and **Google Apps Script** to automate checks in Google Sheets.
+At Shopee, I use **SQL** to investigate logistics losses and distinguish duplicate records from cases that reappear in later weeks. I also automate checks and build dashboards with **Google Apps Script and Google Sheets**.
 
-## Featured projects
-
-### 🔸 [Controle Financeiro API](https://github.com/sthefani-vertemati/controle-financeiro-api)
-
-A REST API for recording income and expenses, calculating balances and tracking spending on impulse purchases.
-
-`TypeScript` `NestJS` `MongoDB`
-
-### 🔸 Recovery Hub · In development
-
-I’m building a web app to track logistics losses until each case is closed. Planned features include a timeline for each parcel and a check to prevent duplicate tracking numbers.
-
-`PHP` `Laravel` `PostgreSQL` `JavaScript`
-
-## Tech stack
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en1.png" width="100%" alt="Tech stack">
 
 ![Python, Java, JavaScript, TypeScript, PHP, Laravel, NestJS, PostgreSQL, MongoDB, Git](https://skillicons.dev/icons?i=python,java,js,ts,php,laravel,nestjs,postgres,mongodb,git&perline=10&theme=dark)
 
-| Area | Tools and languages |
-| --- | --- |
-| Data and automation | SQL (Presto), Google Sheets, Google Apps Script, Python |
-| Front-end | HTML, CSS, JavaScript |
-| Back-end | PHP, Laravel, TypeScript, NestJS, Java |
-| Databases | PostgreSQL, MongoDB |
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en2.png" width="100%" alt="Featured projects">
 
----
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-encard0.png" width="100%" alt="Controle Financeiro API — View code ↗">](https://github.com/sthefani-vertemati/controle-financeiro-api)
 
-[![LinkedIn — Sthefani Vertemati](https://img.shields.io/badge/LinkedIn-Sthefani%20Vertemati-FFA024?style=for-the-badge&labelColor=101419)](https://www.linkedin.com/in/sthefani-vertemati/)
+A REST API for recording income and expenses, calculating balances and tracking impulse purchases.
+
+`TypeScript` `NestJS` `MongoDB`
+
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-encard1.png" width="100%" alt="Recovery Hub — In development">
+
+I’m building a web app to track logistics losses. Planned features include a timeline for each parcel and a check for duplicate tracking numbers.
+
+`PHP` `Laravel` `PostgreSQL` `JavaScript`
+
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">](https://www.linkedin.com/in/sthefani-vertemati/)

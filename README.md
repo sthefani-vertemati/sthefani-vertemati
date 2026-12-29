@@ -1,38 +1,29 @@
-![Sthefani Vertemati — Software Development & Data Analytics](./circuito.gif)
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-banner.gif" width="100%" alt="Sthefani Vertemati — Software Development &amp; Data Analytics">
 
-**Português (BR)** · [English](./README.en.md)
+**Português (BR)** · [English](https://github.com/sthefani-vertemati/sthefani-vertemati/blob/main/README.en.md)
 
-## Sobre mim
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt0.png" width="100%" alt="Sobre mim">
 
-Sou **Sthefani Vertemati**, estudante de Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie, em São Paulo. Trabalho com dados na Shopee e desenvolvo aplicações web.
+Sou **Sthefani Vertemati**, estudante de Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie. Trabalho com dados na Shopee e desenvolvo aplicações web.
 
-No meu dia a dia, uma pergunta muda a forma de contar perdas logísticas. Um pacote apareceu duas vezes no mesmo relatório ou voltou a aparecer em outra semana? Uso **SQL (Presto)** para separar esses casos e **Google Apps Script** para automatizar as conferências no Google Sheets.
+Na Shopee, uso **SQL** para investigar perdas logísticas e distinguir registros duplicados de casos que voltam a aparecer em outras semanas. Também automatizo conferências e crio painéis com **Google Apps Script e Google Sheets**.
 
-## Projetos em destaque
-
-### 🔸 [Controle Financeiro API](https://github.com/sthefani-vertemati/controle-financeiro-api)
-
-API REST para registrar receitas e despesas, calcular o saldo e acompanhar quanto foi gasto em compras por impulso.
-
-`TypeScript` `NestJS` `MongoDB`
-
-### 🔸 Recovery Hub · Em desenvolvimento
-
-Estou desenvolvendo uma aplicação web para acompanhar ocorrências de perda logística até o encerramento de cada caso. O projeto prevê um histórico por pacote e uma regra para impedir cadastros duplicados pelo código de rastreio.
-
-`PHP` `Laravel` `PostgreSQL` `JavaScript`
-
-## Tecnologias
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt1.png" width="100%" alt="Tecnologias">
 
 ![Python, Java, JavaScript, TypeScript, PHP, Laravel, NestJS, PostgreSQL, MongoDB, Git](https://skillicons.dev/icons?i=python,java,js,ts,php,laravel,nestjs,postgres,mongodb,git&perline=10&theme=dark)
 
-| Área | Ferramentas e linguagens |
-| --- | --- |
-| Dados e automação | SQL (Presto), Google Sheets, Google Apps Script, Python |
-| Front-end | HTML, CSS, JavaScript |
-| Back-end | PHP, Laravel, TypeScript, NestJS, Java |
-| Bancos de dados | PostgreSQL, MongoDB |
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt2.png" width="100%" alt="Projetos em destaque">
 
----
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-ptcard0.png" width="100%" alt="Controle Financeiro API — Ver código ↗">](https://github.com/sthefani-vertemati/controle-financeiro-api)
 
-[![LinkedIn — Sthefani Vertemati](https://img.shields.io/badge/LinkedIn-Sthefani%20Vertemati-FFA024?style=for-the-badge&labelColor=101419)](https://www.linkedin.com/in/sthefani-vertemati/)
+API REST para registrar receitas e despesas, calcular o saldo e acompanhar os gastos com compras por impulso.
+
+`TypeScript` `NestJS` `MongoDB`
+
+<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-ptcard1.png" width="100%" alt="Recovery Hub — Em desenvolvimento">
+
+Aplicação web que estou desenvolvendo para acompanhar perdas logísticas. O projeto prevê um histórico por pacote e uma validação para evitar cadastros duplicados.
+
+`PHP` `Laravel` `PostgreSQL` `JavaScript`
+
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">](https://www.linkedin.com/in/sthefani-vertemati/)
