@@ -4,9 +4,11 @@
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt0.png" width="100%" alt="Sobre mim">
 
-Sou **Sthefani Vertemati**, estudante de Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie. Trabalho com dados na Shopee e desenvolvo aplicações web.
+Sou Sthefani Vertemati, estudante de Análise e Desenvolvimento de Sistemas na Universidade Presbiteriana Mackenzie e graduada em Administração.
 
-Na Shopee, uso **SQL** para investigar perdas logísticas e distinguir registros duplicados de casos que voltam a aparecer em outras semanas. Também automatizo conferências e crio painéis com **Google Apps Script e Google Sheets**.
+Atualmente, atuo na Shopee com análise de dados, desenvolvimento de consultas SQL, automação de processos e construção de dashboards.
+
+Tenho direcionado minha carreira para o desenvolvimento de software, aprofundando meus conhecimentos em aplicações web, APIs REST, bancos de dados e desenvolvimento Full Stack, unindo minha experiência em negócios à tecnologia.
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-pt1.png" width="100%" alt="Tecnologias">
 
