@@ -1,4 +1,4 @@
-![Sthefani Vertemati — Software Development & Data Analytics](./circuito.svg)
+![Sthefani Vertemati — Software Development & Data Analytics](./circuito.gif)
 
 **Português (BR)** · [English](./README.en.md)
 
