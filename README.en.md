@@ -4,26 +4,54 @@
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en0.png" width="100%" alt="About me">
 
-I’m **Sthefani Vertemati**, a Systems Analysis and Development student at Mackenzie Presbyterian University. I work with data at Shopee and build web applications.
+I'm Sthefani Vertemati, a Systems Analysis and Development student at Mackenzie Presbyterian University. I also hold a degree in Business Administration.
 
-At Shopee, I use **SQL** to investigate logistics losses and distinguish duplicate records from cases that reappear in later weeks. I also automate checks and build dashboards with **Google Apps Script and Google Sheets**.
+I currently work at Shopee, focusing on data analysis, SQL queries, process automation and dashboard development.
+
+I'm pursuing a career in software development, expanding my knowledge of web applications, REST APIs, databases and full-stack development while combining my business background with technology.
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en1.png" width="100%" alt="Tech stack">
 
-![Python, Java, JavaScript, TypeScript, PHP, Laravel, NestJS, PostgreSQL, MongoDB, Git](https://skillicons.dev/icons?i=python,java,js,ts,php,laravel,nestjs,postgres,mongodb,git&perline=10&theme=dark)
+#### 🔸 Front-end
+
+![Front-end](https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark)
+
+#### 🔸 Back-end
+
+![Back-end](https://skillicons.dev/icons?i=java,python,php,laravel,nodejs,nestjs&theme=dark)
+
+#### 🔸 Data & Databases
+
+![Databases](https://skillicons.dev/icons?i=postgres,mongodb&theme=dark)
+
+![SQL](https://img.shields.io/badge/SQL-101419?style=for-the-badge&logo=sqlite&logoColor=FFA024)
+![Presto](https://img.shields.io/badge/Presto-101419?style=for-the-badge&logo=presto&logoColor=FFA024)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-101419?style=for-the-badge&logo=googlesheets&logoColor=34A853)
+![Apps Script](https://img.shields.io/badge/Apps_Script-101419?style=for-the-badge&logo=googleappsscript&logoColor=FFA024)
+![Excel](https://img.shields.io/badge/Excel-101419?style=for-the-badge&logo=googlesheets&logoColor=217346)
+
+#### 🔸 Tools & Version Control
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark)
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-en2.png" width="100%" alt="Featured projects">
 
-[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-encard0.png" width="100%" alt="Controle Financeiro API — View code ↗">](https://github.com/sthefani-vertemati/controle-financeiro-api)
+[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-encard0.png" width="100%" alt="Controle Financeiro API — View code">](https://github.com/sthefani-vertemati/controle-financeiro-api)
 
-A REST API for recording income and expenses, calculating balances and tracking impulse purchases.
+A REST API for personal finance management, designed to track income and expenses, calculate balances and monitor impulse spending.
 
-`TypeScript` `NestJS` `MongoDB`
+<img src="https://skillicons.dev/icons?i=ts,nestjs,mongodb&theme=dark" height="35" alt="TypeScript, NestJS and MongoDB">
 
 <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-encard1.png" width="100%" alt="Recovery Hub — In development">
 
-I’m building a web app to track logistics losses. Planned features include a timeline for each parcel and a check for duplicate tracking numbers.
+A full-stack web application for managing logistics incidents and tracking financial recovery, inspired by my professional experience in data analysis and business operations.
 
-`PHP` `Laravel` `PostgreSQL` `JavaScript`
+<img src="https://skillicons.dev/icons?i=php,laravel,postgres,js,html,css&theme=dark" height="35" alt="PHP, Laravel, PostgreSQL, JavaScript, HTML5 and CSS3">
 
-[<img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">](https://www.linkedin.com/in/sthefani-vertemati/)
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sthefani-vertemati/">
+    <img src="https://raw.githubusercontent.com/sthefani-vertemati/sthefani-vertemati/main/b3-linkedin.png" width="270" alt="LinkedIn — Sthefani Vertemati">
+  </a>
+</p>
